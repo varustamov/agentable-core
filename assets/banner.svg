@@ -45,9 +45,6 @@
 
     <rect x="162" y="236" width="80" height="26" rx="13" fill="#2563eb22" stroke="#2563eb55" stroke-width="1"/>
     <text x="202" y="253" fill="#60a5fa" text-anchor="middle">Python SDK</text>
-
-    <rect x="254" y="236" width="60" height="26" rx="13" fill="#059669" fill-opacity="0.15" stroke="#05966955" stroke-width="1"/>
-    <text x="284" y="253" fill="#34d399" text-anchor="middle">x402</text>
   </g>
 
   <!-- Right side: level ladder -->
@@ -62,7 +59,7 @@
     <!-- L4 -->
     <rect x="0" y="72" width="440" height="30" rx="6" fill="#2563eb" fill-opacity="0.12" stroke="#2563eb" stroke-width="1" stroke-opacity="0.4"/>
     <text x="12" y="92" font-family="'SF Mono', monospace" font-size="12" fill="#60a5fa" font-weight="600">L4</text>
-    <text x="44" y="92" font-family="-apple-system, sans-serif" font-size="13" fill="#cbd5e1">Payable — x402 protocol, USDC on Base</text>
+    <text x="44" y="92" font-family="-apple-system, sans-serif" font-size="13" fill="#cbd5e1">Integrated — MCP server, webhooks, auth</text>
 
     <!-- L3 -->
     <rect x="0" y="108" width="440" height="30" rx="6" fill="#0891b2" fill-opacity="0.12" stroke="#0891b2" stroke-width="1" stroke-opacity="0.4"/>
